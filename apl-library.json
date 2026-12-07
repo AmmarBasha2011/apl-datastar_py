@@ -1,0 +1,20 @@
+{
+  "name": "datastar_py",
+  "package": "datastar-py",
+  "version": "1.0.0",
+  "title": "مكتبة datastar_py — مكتبة datastar_py للغة APL للغة APL",
+  "description": "مكتبة datastar_py للغة APL. كلمات عربية للغة APL تلف حزمة datastar_py.",
+  "entry": "datastar_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datastar-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datastar_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datastar_py"
+}
